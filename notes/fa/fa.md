@@ -142,7 +142,7 @@ Twelve features, grouped by what they try to isolate.
 
 ### Style
 
-**Styles counter styles** — Certain teams' styles, e.g. high pressing, possession, counterattack, can neutralize or be (dis)advantaged versus another style.
+**Styles counter styles** — Certain teams' styles, e.g. high pressing, possession, counterattack, can neutralize or be (dis)advantaged versus another style. For example, a lazy possession team with a defensively lax midfield gets hit on the counter by an underdog team with pace and power upfront. This is basically the story of NFFC vs MCFC 26/27, with Delap scoring twice. Delap is quick and strong, so running directly in a counter suits him.
 
 **Style can overpower strength** — The matchup more or less overpowers any strength-difference features to produce a contrarian result that is "unexpected". We will use match aggregate statistics for this. But it is subject to the [game state problem](#game-state-weighting): a match statistic is aggregated across the game state time series.
 
@@ -172,14 +172,6 @@ Concrete mismatches:
 **Why player ratings, for now** — These are all (creative) functions of player ratings, assuming they are indicative of performance and that past performance carries into future performance. Player ratings are proprietary functions of events/tracking data in the algo sense, and journalist human views (eye tests). We use ratings, for now, because we do not have detailed events data, nor do we have a view on how to process events/tracking data to assess performance better than the ratings providers.
 
 **Ratings** — Use historical player ratings to measure effectiveness of the XI. Statistical/algo ratings vs journal ratings.
-
-Variants:
-
-* **Weight new transfers more**, as existing players already have a baseline strength from last season.
-* **Weight recent form more vs past historical form** (e.g. past seasons' ratings with large $n$). Important for players who aren't nailed-on starters (aka Skelly in midfield banged vs Fulham replacing Zubimendi, but was poorly rated at LB in the past).
-* **Weight z-scores by position group** (attackers, midfielders, defenders, GK). Relative performance to your position group instead of your squad.
-* **Weight journal vs algo.** How much weight do you put in a journalist view vs an algo view? Stat padders might get artificially boosted by algos (see Gyokeres in Arsenal vs Atletico, UCL semi first leg 25/26, rated highly by BBC/Sky and fans but poorly by the algorithm. Not good.)
-* **Theoretical ideal lineup construction algorithm.** Player position placement matters too! Sometimes fans complain when the manager plays the player in the wrong position. E.g. when Zubimendi was failing, Arteta caved in to what us fans had been crying out for and shifted MLS from LB to CM. This led us to a title win and UCL final. So in other words, Skelly playing in CM boosted his player performance, in his natural position.
 
 **Out-of-Position Index** — Penalize managers for playing players out of position. This means we need to detect how much to penalize per player, and have a view on how well each player performs per position usually. And out-of-sample (aka new tryout matches) need to be weighed! Say a player is played OOP for the first time this season. How do we price that?
 
