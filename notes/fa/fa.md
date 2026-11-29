@@ -44,13 +44,17 @@ Another problem in football betting is the problem of how fast one updates prior
 
 A generalisation of priors and updating into live trading is, given new information when watching a live game, how do you price and evalute your priors in-game? And then make decisions accordingly, on-the-fly?
 
-### Independent Bets
+### Concavity and Profit Taking and Risk Adversity
 
-Unlike stocks, football matches are independent bets. This implies, given the factors above, that each team at any point in time has the same type of factors driving their outcomes, but all with different content and weights.
+So one problem I encounter continuously is if you are in the money on a position when the optimal time to take profit it. And my experience is, it is better to be cautious and take profit ITM rather than wait out the game for that concave tail of probability to fill in, because that exposes you to upset risk
 
-### The Fundamental Law of Active Investing
+For example, if it was 1-0 and you went in at 55 and its 2-0 and now its 75, do you profit take or try and pray it remains 2-0 or better, and take the risk of a 2-1 comeback dropping the probability? For MUFC vs BFC 0-4, I went in at 1-0 but exited at 2-0 as I feared a 2-1 or a United comeback in the second half. So you strip out upset risk but you also remove the upside exposure. 
 
-The problem is that if you do discretionary, your mental bandwidth to track each teams factor decomposition over time diminishes. You only have this amount of time to watch the games, so one heuristic is to use fan forums to bootstrap your decomposition. You leverage their informed views to form your own.
+But it seems better to be cautious at least. Better to make small wins then try to get greedy and get one-shotted.
+
+### The Fundamental Law of Active Management, Applied to Moneyline
+
+The problem is that if you do discretionary, your mental bandwidth to track each teams factor decomposition over time diminishes. You only have this amount of time to watch the games, so one heuristic is to use fan forums to bootstrap your decomposition. You leverage their informed views to form your own. 
 
 ## Modelling Problems
 
@@ -376,3 +380,13 @@ Can we predict which teams get the most injuries?
 
 * Run a regression with distance run and total substitute minutes on injury time per season.
 * Should be able to prove that better substitute management results in fewer injuries.
+
+## 26/27 Season So Far
+
+It seems as if 26/27 EPL is an unusually high logloss season, I wonder if there is a correlation of season cumulative logloss and number of new managers? 
+
+These managers, Poch/Carrick, Jaissle, Maresca, Alonso, all seem to be insistent on playing a high press, which is a style factor, but without considering the player profiling factor of their squads, aka their team is too slow and immobile to play a high press.
+
+As a result, the smaller club teams, and the Bermuda triangle teams, end up adopting a counterattack/transition based game to exploit this and get results against the bigger teams, which leads to be suspect this season will have a record gameweek-to-date logloss curve. 
+
+That could have implications saying the market is less correct on average this season and it pays to be more contrarian. 
