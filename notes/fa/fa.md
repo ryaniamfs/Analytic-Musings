@@ -185,6 +185,15 @@ Each player has a unique profile, skillset, strengths and weaknesses. It is impo
 
 Being able to look at a team throughout a season and have a feel of what the best setup is per game across the different positions is a valuable skill, and is player profiling.
 
+Three main sources:
+
+* Watching the games - your own eyes
+* Fans - Their opinion
+* Stats - What is recorded
+* EAFC Stats - A quick way to bootstrap a player profile you haven't seen.
+
+The fundamental law of active management comes into play here as you only have limited time to profile such a cross section of players, imagine 20 players x 20 teams in a season, that is 400 players! So you need tricks to compress your time to profile, to get the 80-20.
+
 ### Availability and Injury
 
 **Injuries cost points** — In theory, injuries to key players can damage outcomes. AFCON is basically an injury.
@@ -207,7 +216,7 @@ Being able to look at a team throughout a season and have a feel of what the bes
 
 ### Fatigue, Congestion and Rotation
 
-**Congestion degrades performance** — Playing too many games in a tight schedule does impact performance versus being well-rested.
+**Congestion degrades performance** — Playing too many games in a tight schedule does impact performance versus being well-rested. It is therefore imperative to keep track of the lineups and outcomes/statistics of the midweek European games leading into a weekend fixture.
 
 * **Team Fatigue** — Team level fatigue from tight schedules, low rotation etc. Links to [injury/unavailability factors](#availability-and-injury).
 * **Player Level Fatigue** — The idea being a drop in performance of players due to burnout can impact results. Links to [player selection](#player-selection) and [injury/unavailability factors](#availability-and-injury).
@@ -216,11 +225,13 @@ Being able to look at a team throughout a season and have a feel of what the bes
 **Example** — Need to find examples where teams bust a gut early in the season and then collapse towards the tail end (e.g. the Arteta and Klopp Arsenal April collapses). Usually accompanied by a congested schedule and injury pileup.
 
 
-### Environment
+### Environment (H/A)
 
-For some god damn reason, a weak team playing a stronger team, at night, home, and it rains, basically gives the weaker team a HUGE favour. Maybe it's because the pitch gets slippery and the weak team is filled with grafters/hustlers while the stronger team players are more technical. So when it gets rainy, the grafters gain motivation and the technical guys get lazy. This sounds crazy, but we've observed it twice this season. 
+The 26/27 2-2 NUFC vs ARS draw at SJP gave me great insight into the power of environment. It was 1-0 and we were comfortable going into the break, but in 10 minutes we were 2-1 down. At 1-1, SJP went crazy, the crowd was roaring and it gave energy to the players. They pressed us, we made mistakes.
 
-26/27 Leeds vs Newcastle, Forest vs City.
+So it is quite clear that the crowd and environment can influence the game state.
+
+What I find interesting also is that empirically I feel like night games away give the home crowd alot more "power", the 2-2 was at night. So even the match time feeds into the environment factor.
 
 ### Motivation
 
@@ -235,19 +246,7 @@ Examples:
 * Title winners having won already at the end of the season, with no motivation. Doesn't happen often in the EPL though, unlike BL or L1.
 * Sometimes teams with nothing to play for rest players for a big game.
 
-### Home and Away
-
-**Construction** — A home team score and an away team score.
-
-**Home advantage is team-specific** — Certain teams have more home/away advantage than others. Andrew Mack's SSMIE book talks about a ZSD model for this. Window of points/league weighted home points vs away points difference.
-
-**Example** — Interaction effect with the [referee](#referee): we know sometimes referees get swayed by the home crowd and skew decisions.
-
-### Referee
-
-Some kind of league/point-weighted referee score based on past fixtures over a long period of time with the same team. The idea being that sometimes referees have biases against certain teams.
-
-### Informed Fan
+### Fan Sentiment
 
 **Sharps vs Noise Fans** — With any text based dataset, there will be informed, sharp fans who have accurate views about the game. There will also be fans who get it completely wrong. How can we separate the two?
 
@@ -259,17 +258,18 @@ Some kind of league/point-weighted referee score based on past fixtures over a l
 * **As an odds adjustment** — Sentiment score differential against closing odds residual. Or some kind of discount adjustment to the final prediction odds.
 * **Crowd view on lineup alpha** — Effectively the wisdom of the crowd applied to the [starting XI alpha feature](#player-selection). For example, if fans think it is a bad lineup choice, they will be complaining in the release thread.
 
-### Bookie Odds
-
-**The Benter boost** — As per Mack. Benter in his paper blended his odds/probs with bookie odds/probs in a logit model. Acts as a form of regularization/shrinkage.
-
-**Other angles to test** — Odds dispersion, wrongness, opening vs closing delta. Need to do EDA on odds. Odds time series from bettingiscool (49 euro/month).
-
 ## Feature Interaction
 
-[Style factors](#style) represent a style that is directed by the manager for the starting XI to execute. However it interacts with [player selection](#player-selection): certain players are responsible for implementing or neutralizing a style. For example, a destroyer like Caicedo or Rice for a possession team prevents a counterattacking team from executing effectively.
+### Style and Player Selection/Profiling
 
-Style factors also interact with [home and away](#home-and-away). In general, home teams tend to want to dominate and have more possession. Not always the case though.
+We've seen in 26/27 how the new managers implemented a high pressing system despite slow/leggy midfields (player profiling), aka the squad does not have the profile to play the style the manager wants. This leads to the style itself being ineffective or easily countered, the Bermuda triangle clubs (BHA BM BFC) have taken huge advantage of this to harvest points against the "big six".
+
+So, style and player selection/profiling have huge interactions!
+
+### Player Profiling and Fan Sentiment
+
+As mentioned, fan opinions are one of the toolkits in your arsenal to do player profiling.
+
 
 ## Open Problems: The Discretionary Angle
 
