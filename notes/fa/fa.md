@@ -97,22 +97,21 @@ No matter how much you can find a trend or signal, there are always counterexamp
 
 ## Features
 
-Twelve features, grouped by what they try to isolate.
+Eleven features, each trying to isolate one effect.
 
 | Feature | What it captures | Main input |
 | --- | --- | --- |
 | [Core Strength](#core-strength) | Season-stable squad and manager strength | Past position/points, squad value, transfers in and out |
-| [Momentum](#momentum) | Short-window xG vs goal-difference over/underperformance | Match xG and goals, adjusted for opponent and game state |
+| [Momentum](#momentum) | Short-window xG vs goal-difference over/underperformance | Match xG and goals, adjusted for opponent, game state and structural finishing |
 | [Style](#style) | Style matchups that neutralize raw strength gaps | Match aggregate stats, squad attributes |
-| [Player Selection](#player-selection) | Alpha in the chosen XI relative to the theoretical ideal XI | Historical player ratings, algo and journalist |
+| [Player Selection](#player-selection) | Alpha in the chosen XI relative to the theoretical ideal XI | Historical player ratings (algo and journalist), out-of-position usage |
+| [Player Profiling](#player-profiling) | Each player's skillset, strengths and weaknesses, and the best setup per game | Watching games, fan opinion, stats, EAFC ratings |
 | [Availability and Injury](#availability-and-injury) | Importance of missing players and replacement quality | Injury lists, historical player ratings |
-| [Manager](#manager) | Manager alpha, H2H records, style tendencies | Tenure results, wages/net spend, past fixtures |
+| [Manager](#manager) | Manager alpha, H2H records, style tendencies | Tenure results, past fixtures, rolling style |
 | [Fatigue, Congestion and Rotation](#fatigue-congestion-and-rotation) | Performance decay from schedule density and low rotation | Fixture count, distance run, minutes dispersion |
+| [Environment (H/A)](#environment-ha) | Crowd and venue effects on game state, including match time | Home/away splits, kickoff time |
 | [Motivation](#motivation) | Incentive differentials late in a season | League position, games remaining |
-| [Home and Away](#home-and-away) | Team-specific home/away advantage | Points/league-weighted home vs away splits |
-| [Referee](#referee) | Referee bias toward or against certain teams | Past fixtures by referee |
-| [Informed Fan](#informed-fan) | Sharp fan sentiment, especially on lineup release | Reddit, X and Instagram text |
-| [Bookie Odds](#bookie-odds) | The market prior as shrinkage (the Benter boost) | Opening/closing odds, odds dispersion |
+| [Fan Sentiment](#fan-sentiment) | Sharp fan sentiment, especially on lineup release | Reddit, X and Instagram text |
 
 ### Core Strength
 
@@ -181,18 +180,18 @@ Concrete mismatches:
 
 ### Player Profiling
 
-Each player has a unique profile, skillset, strengths and weaknesses. It is important to understand how to profile each player. Together, the player profiles make player selection. An easy way to bootstrap a profile is to hop on a reddit or forum and read what the dedicated fans of a team think of the player - they watch him every week. They are informed parties.
+**Every player has a profile** — Each player has a unique skillset, strengths and weaknesses. Together, the player profiles feed into [player selection](#player-selection). Being able to look at a team throughout a season and get a feel for the best setup per game, across the different positions, is a valuable skill. That is player profiling.
 
-Being able to look at a team throughout a season and have a feel of what the best setup is per game across the different positions is a valuable skill, and is player profiling.
+**Fans as a bootstrap** — An easy way to bootstrap a profile is to hop on Reddit or a forum and read what a team's dedicated fans think of the player. They watch him every week, so they are informed parties.
 
-Three main sources:
+Four main sources:
 
-* Watching the games - your own eyes
-* Fans - Their opinion
-* Stats - What is recorded
-* EAFC Stats - A quick way to bootstrap a player profile you haven't seen.
+* **Watching the games** — Your own eyes.
+* **Fans** — Their opinion.
+* **Stats** — What is recorded.
+* **EAFC stats** — A quick way to bootstrap a profile for a player you haven't seen.
 
-The fundamental law of active management comes into play here as you only have limited time to profile such a cross section of players, imagine 20 players x 20 teams in a season, that is 400 players! So you need tricks to compress your time to profile, to get the 80-20.
+**Breadth problem** — The [fundamental law of active management](#the-fundamental-law-of-active-management-applied-to-moneyline) comes into play here, as you only have limited time to profile such a wide cross-section of players. Imagine 20 players x 20 teams in a season: that is 400 players! So you need tricks to compress your profiling time and get the 80/20.
 
 ### Availability and Injury
 
@@ -227,11 +226,11 @@ The fundamental law of active management comes into play here as you only have l
 
 ### Environment (H/A)
 
-The 26/27 2-2 NUFC vs ARS draw at SJP gave me great insight into the power of environment. It was 1-0 and we were comfortable going into the break, but in 10 minutes we were 2-1 down. At 1-1, SJP went crazy, the crowd was roaring and it gave energy to the players. They pressed us, we made mistakes.
+**The crowd moves game state** — The crowd and environment can clearly influence the game state.
 
-So it is quite clear that the crowd and environment can influence the game state.
+> **Example.** The 26/27 2-2 draw between NUFC and ARS at SJP gave me great insight into the power of environment. We were 1-0 up and comfortable going into the break, but within 10 minutes we were 2-1 down. At 1-1, SJP went crazy. The crowd was roaring and it gave energy to the players. They pressed us, and we made mistakes.
 
-What I find interesting also is that empirically I feel like night games away give the home crowd alot more "power", the 2-2 was at night. So even the match time feeds into the environment factor.
+**Match time matters** — Empirically, I feel like night games give the home crowd a lot more "power" (the 2-2 was at night). So even kickoff time feeds into the environment factor.
 
 ### Motivation
 
