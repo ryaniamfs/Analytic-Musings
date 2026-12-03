@@ -15,6 +15,12 @@ That's my stance.
 
 And then who knows, I might be able to become the Arsenal manager in 10 years. 
 
+The story is that I sought to build a quantitative model to predict games, BUT it failed to beat sharp money. So, I pivoted into discretionary. Then as I did so, I realized that my features, strong data pipeline/backend and frontend dashboards and statistics gave me quite a good edge in predicting games in a discretionary fashion!
+
+So I decided to pivot fully and focus on a qualitative, factor based framework. Each team has a set of factors (expanded below). These factors then influence the game outcomes. They evolve over time, so our job as a bettor is to construct these factors and evolve them temporally as the season progresses. 
+
+The discretionary element is, we don't know the WEIGHT of the factors. In other words, we cannot assess systematically how much factor X contributes, because factor X in itself is a qualitative thing. For example, a style factor. A player selection factor. So to construct these factors, qualitatively, and weigh them, is the key skill in betting.
+
 ## Overview
 
 What are we doing? We are observing patterns that happen in situations. We then ask, how can we generalize or quantify this pattern? Can we model it?
@@ -265,6 +271,8 @@ Examples:
 * **Club XI posts as a data source** — Official club pages will always release the XI on X and Instagram. Does the data there have any predictive power as a signal? Perhaps some kind of sentiment score, on Instagram and X.
 * **As an odds adjustment** — Sentiment score differential against closing odds residual. Or some kind of discount adjustment to the final prediction odds.
 * **Crowd view on lineup alpha** — Effectively the wisdom of the crowd applied to the [starting XI alpha feature](#player-selection). For example, if fans think it is a bad lineup choice, they will be complaining in the release thread.
+
+
 
 ## Feature Interaction
 
