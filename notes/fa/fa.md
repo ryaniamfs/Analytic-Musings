@@ -21,6 +21,8 @@ So I decided to pivot fully and focus on a qualitative, factor based framework. 
 
 The discretionary element is, we don't know the WEIGHT of the factors. In other words, we cannot assess systematically how much factor X contributes, because factor X in itself is a qualitative thing. For example, a style factor. A player selection factor. So to construct these factors, qualitatively, and weigh them, is the key skill in betting.
 
+You bet if you assess both sets of factors for both teams for a matchup and clearly the factors are in favor of one team, and the prices look out of line. If you don't have a handle on the factors, then you stay out.
+
 ## Overview
 
 What are we doing? We are observing patterns that happen in situations. We then ask, how can we generalize or quantify this pattern? Can we model it?
