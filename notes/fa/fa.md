@@ -13,6 +13,8 @@ Then, my belief is that with a strong framework and understanding, the PnL will 
 
 That's my stance. 
 
+And then who knows, I might be able to become the Arsenal manager in 10 years. 
+
 ## Overview
 
 What are we doing? We are observing patterns that happen in situations. We then ask, how can we generalize or quantify this pattern? Can we model it?
