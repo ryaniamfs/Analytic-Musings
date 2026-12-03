@@ -5,6 +5,13 @@ category: FA
 date: 2026-05-26
 ---
 
+## My Goal
+
+My goal is to come up with an analytical framework that is data driven BUT discretionary/qualitative in nature to understand the key drivers of football games. Basically, build a factor-based framework for understanding the game.
+
+Then, my belief is that with a strong framework and understanding, the PnL will follow as a consequence. Thus, we should worry less about optimizing the betting, and worry more about getting the framework correct and effective.
+
+That's my stance. 
 
 ## Overview
 
